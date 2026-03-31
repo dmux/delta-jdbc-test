@@ -1,0 +1,4 @@
+pyspark==4.1.1
+delta-spark==4.1.0
+importlib-metadata==6.11.0
+psycopg2-binary==2.9.9
